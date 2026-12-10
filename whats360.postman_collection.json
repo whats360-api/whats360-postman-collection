@@ -1,6 +1,11 @@
 {
   "info": {
     "name": "whats360.live WhatsApp API (draft)",
+    "version": {
+      "major": 0,
+      "minor": 1,
+      "patch": 0
+    },
     "description": "Built from the official whats360.live developer reference. Not run against production. Set api_key and device_id in the environment. Never commit real values.",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
