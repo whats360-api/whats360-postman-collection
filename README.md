@@ -2,6 +2,10 @@
 
 Importable Postman collection for the [whats360.live WhatsApp API](https://github.com/whats360-api/whats360-api-docs): send messages, manage devices, run campaigns.
 
+## Version
+
+0.1.0. The collection file carries that number in its `info.version`, and [CHANGELOG.md](CHANGELOG.md) is the record of what changed in each version.
+
 ## Use
 1. Import `whats360.postman_collection.json` and `whats360.postman_environment.json`.
 2. In the environment set `api_key` (your token) and `device_id`. Leave them empty in anything you commit or share.
